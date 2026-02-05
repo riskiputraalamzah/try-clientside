@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="welcome-screen hidden">
+        <img
+          src="./assets/Sprites/shooter.png"
+          class="shooter"
+          alt=""
+          class="shooter"
+        />
+
+        <div class="info-player">
+          <input type="text" placeholder="input username" />
+          <select name="" id="">
+            <option value="" selected disabled>Select Level</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+        <div class="guns">
+          <div class="gun1">
+            <img src="./assets/Sprites/gun1.png" alt="" />
+            <input type="radio" name="gun" value="gun1" />
+          </div>
+          <div class="gun2">
+            <img src="./assets/Sprites/gun2.png" alt="" />
+            <input type="radio" name="gun" value="gun2" />
+          </div>
+        </div>
+        <div class="targets">
+          <div class="target-1">
+            <img src="./assets/Sprites/target1.png" alt="" />
+            <input type="radio" name="targets" value="target1" id="" />
+          </div>
+          <div class="target-2">
+            <img src="./assets/Sprites/target2.png" alt="" />
+            <input type="radio" name="targets" value="target2" id="" />
+          </div>
+          <div class="target-3">
+            <img src="./assets/Sprites/target3.png" alt="" />
+            <input type="radio" name="targets" value="target3" id="" />
+          </div>
+        </div>
+
+        <div class="cta">
+          <button class="play">Play Game</button>
+          <button class="instruction">Instruction</button>
+        </div>
+      </div>
+      <div class="game-board">
+        <div class="info-player">
+          <div>Player Name</div>
+          <div>Score : <span>52</span></div>
+          <div>Time : <span>00.22</span></div>
+        </div>
+        <div class="leaderboard">
+          <div class="title">leaderboard</div>
+          <select name="" id="">
+            <option value="score">Select By Score</option>
+          </select>
+          <div class="list-leaderboard">
+            <div class="list">
+              <div class="info">
+                <div class="name">Thomas Galih</div>
+                <div class="score">Score : 44</div>
+              </div>
+              <button>Detail</button>
+            </div>
+            <div class="list">
+              <div class="info">
+                <div class="name">Thomas Galih</div>
+                <div class="score">Score : 44</div>
+              </div>
+              <button>Detail</button>
+            </div>
+            <div class="list">
+              <div class="info">
+                <div class="name">Thomas Galih</div>
+                <div class="score">Score : 44</div>
+              </div>
+              <button>Detail</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-area">
+          <img class="gun-selected" src="./assets/Sprites/gun1.png" alt="" />
+
+          <img class="target" src="./assets/Sprites/target1.png" alt="" />
+          <img class="target" src="./assets/Sprites/target1.png" alt="" />
+          <img class="target" src="./assets/Sprites/target1.png" alt="" />
+        </div>
+      </div>
+      <div class="box-instruction hidden">
+        <div class="title-box">
+          <h1>How to play Game</h1>
+          <span>X</span>
+        </div>
+        <ol>
+          <li>input username</li>
+          <li>Point The Pointer at the target</li>
+          <li>Click To shoot</li>
+          <li>Get a Point</li>
+          <li>Enjoy</li>
+        </ol>
+      </div>
+    </div>
+    <script src="./assets/script.js"></script>
+  </body>
+</html>

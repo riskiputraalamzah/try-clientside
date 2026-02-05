@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1000px;
+  height: 600px;
+  border: 1px solid red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.welcome-screen .info-player {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.welcome-screen {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.welcome-screen .info-player input,
+.welcome-screen .info-player select {
+  padding: 10px 5px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.welcome-screen .guns,
+.welcome-screen .targets {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  gap: 1rem;
+}
+.welcome-screen .guns img,
+.welcome-screen .targets img {
+  width: 100px;
+}
+.welcome-screen .guns > *,
+.welcome-screen .targets > * {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  gap: 0.5rem;
+  justify-content: space-between;
+}
+/* .info-player {
+  margin: 1rem 0;
+} */
+
+.welcome-screen .shooter {
+  margin: 0 auto;
+  display: block;
+}
+
+.welcome-screen .cta {
+  display: flex;
+  gap: 1rem;
+}
+.welcome-screen .cta button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: red;
+  color: white;
+  border: 2px solid red;
+}
+.welcome-screen .cta button:first-child {
+  background-color: green;
+  color: white;
+  border: 2px solid green;
+}
+
+.box-instruction {
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+  color: white;
+  padding: 1rem;
+  width: 55%;
+  margin-left: 30px;
+  line-height: 2rem;
+  height: 70%;
+}
+
+.box-instruction .title-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.box-instruction ol {
+  margin-left: 1rem;
+}
+
+.box-instruction .title-box span {
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: red;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: cursive;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.game-board {
+  background-image: url("Sprites/background.jpg") !important;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.game-board {
+  display: flex;
+  position: relative;
+}
+
+.game-board .info-player {
+  width: 80%;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  height: 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+.game-board .leaderboard {
+  width: 20%;
+  background-color: black;
+  color: white;
+}
+
+.game-board .leaderboard {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 0.5rem;
+}
+
+.game-board .leaderboard .title {
+  text-transform: uppercase;
+  font-family: sans-serif;
+  font-weight: bold;
+  font-size: 21px;
+}
+
+.game-board .leaderboard select {
+  padding: 8px 4px;
+}
+
+.game-board .leaderboard .list-leaderboard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.game-board .leaderboard .list-leaderboard .list {
+  border-bottom: 1px solid rgb(216, 216, 216);
+  padding-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.game-board .leaderboard .list-leaderboard .list .name {
+  font-weight: bold;
+}
+.game-board .leaderboard .list-leaderboard .list button {
+  padding: 2px 8px;
+  font-style: italic;
+  font-weight: bold;
+  background-color: yellow;
+  border: 1px solid yellow;
+  cursor: pointer;
+}
+
+.game-board .game-area {
+  height: 100%;
+  /* background-color: red; */
+  position: absolute;
+  width: 80%;
+
+  height: calc(100% - 30px);
+  bottom: 0;
+}
+
+.game-area .gun-selected {
+  position: absolute;
+  bottom: 0;
+  display: block;
+  width: 200px;
+  transform: translateX(-50%);
+  left: 50%;
+}
+
+.game-area .target {
+  position: absolute;
+  width: 100px;
+}
+
+.game-area .target:nth-child(1) {
+  top: 50%;
+}
+.game-area .target:nth-child(2) {
+  top: 50%;
+  left: 50%;
+}
+.game-area .target:nth-child(3) {
+  top: 20%;
+  left: 20%;
+}
